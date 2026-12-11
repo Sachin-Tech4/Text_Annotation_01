@@ -2,6 +2,7 @@
 Text Annotation Using Python
 
 Project Overview
+
 Text Annotation is a Python-based project that focuses on labelling and categorizing textual data using Natural Language Processing (NLP). The main purpose of this project is to identify important information from raw text and convert it into structured data.
 The project mainly focuses on Named Entity Recognition (NER), which identifies entities such as Person Names, Organizations, Locations, Dates, and Other Categories.
 
@@ -38,6 +39,7 @@ Applications
 - Machine Learning and NLP applications.
 
 Conclusion
+
 This project demonstrates how Python and NLP techniques can convert unstructured text into meaningful and organized data. It provides practical knowledge of text annotation, Named Entity Recognition, data labelling, and Machine Learning.
 
 Project Author: Sachin Maurya
